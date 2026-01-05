@@ -1,0 +1,5 @@
+com\studyzone\manager\RoomManager.class
+com\studyzone\model\Room.class
+com\studyzone\model\DetailedRoom.class
+com\studyzone\config\DatabaseHelper.class
+com\studyzone\controller\RoomController.class

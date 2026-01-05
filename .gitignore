@@ -1,0 +1,14 @@
+# Abaikan Folder Sampah Laravel
+frontend/vendor/
+frontend/node_modules/
+frontend/.env
+frontend/storage/*.key
+
+# Abaikan Folder Sampah Java NetBeans
+backend/build/
+backend/dist/
+backend/nbproject/private/
+
+# Abaikan file sistem
+.DS_Store
+Thumbs.db

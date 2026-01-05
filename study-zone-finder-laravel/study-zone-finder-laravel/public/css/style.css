@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 16px;
+    text-align: center;
+    font-size: 22px;
+}
+
+.container {
+    width: 80%;
+    margin: 30px auto;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.room-title {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.status {
+    margin: 6px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 6px 12px;
+    margin-right: 6px;
+    border-radius: 4px;
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+.btn-edit {
+    background-color: #2563eb;
+}
+
+.btn-detail {
+    background-color: #16a34a;
+}
+
+.btn-delete {
+    background-color: #dc2626;
+}
+
+.btn-add {
+    background-color: #0d9488;
+    margin-bottom: 16px;
+}
+
+.center-box {
+    width: 350px;
+    margin: 100px auto;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 6px;
+    margin-bottom: 12px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.role {
+    font-size: 14px;
+    color: #555;
+}
